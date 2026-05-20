@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos | Xochimani Amolli</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <div class="header-stack">
+    <div class="topbar">
+      <div class="topbar-inner">
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="logo" href="index.html" aria-label="Ir al inicio">
+          <img src="imagenes/logo3.png" alt="Xochimani Amolli">
+        </a>
+
+        <nav class="main-nav" aria-label="Navegacion principal">
+          <a href="index.html#nosotros">Nosotros</a>
+          <a class="active" href="productos.html">Productos</a>
+          <a href="mision.html">Misión</a>
+          <a href="vision.html">Visión</a>
+          <a href="objetivos.html">Objetivos</a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <main>
+    <section class="page-hero products-hero">
+      <div class="page-hero-content">
+        <h1>Productos</h1>
+        <p>Jabones líquidos artesanales en distintas presentaciones</p>
+      </div>
+    </section>
+
+    <section class="section products-page">
+      <div class="section-heading">
+        <span class="eyebrow">Presentaciones disponibles</span>
+        <h2>Elige el tamaño ideal</h2>
+        <p>Contamos con tres presentaciones pensadas para diferentes necesidades de uso.</p>
+      </div>
+
+      <div class="size-grid">
+        <article class="size-card">
+          <div class="size-icon" aria-hidden="true">250</div>
+          <div>
+            <h3>250 ml</h3>
+            <p>Ideal para uso personal, bolso, viajes o espacios pequeños.</p>
+            <span class="product-status">Disponible</span>
+          </div>
+        </article>
+
+        <article class="size-card">
+          <div class="size-icon" aria-hidden="true">500</div>
+          <div>
+            <h3>500 ml</h3>
+            <p>Presentación práctica para el hogar, baño o uso diario.</p>
+            <span class="product-status">Disponible</span>
+          </div>
+        </article>
+
+        <article class="size-card">
+          <div class="size-icon" aria-hidden="true">1 L</div>
+          <div>
+            <h3>1 L</h3>
+            <p>Formato familiar, económico y de mayor duración.</p>
+            <span class="product-status">Disponible</span>
+          </div>
+        </article>
+      </div>
+
+      <section class="product-carousel-section" aria-label="Galería de productos">
+        <!-- Configuracion editable del carrusel:
+             cambia data-carousel-interval para ajustar el tiempo entre imagenes en milisegundos.
+             Ejemplo: 5000 equivale a 5 segundos. -->
+        <div class="product-carousel" data-carousel data-carousel-interval="8000">
+          <button class="carousel-control carousel-control-prev" type="button" aria-label="Imagen anterior" data-carousel-prev>
+            ‹
+          </button>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track">
+              <article class="carousel-slide active">
+                <!-- CAMBIAR IMAGEN DEL CARRUSEL AQUÍ -->
+                <img src="imagenes/caruusel/NB.png" alt="Jabón líquido Noche Buena">
+              </article>
+
+              <article class="carousel-slide">
+                <!-- CAMBIAR IMAGEN DEL CARRUSEL AQUÍ -->
+                <img src="imagenes/caruusel/MON.png" alt="Jabón líquido Magnolia">
+              </article>
+
+              <article class="carousel-slide">
+                <!-- CAMBIAR IMAGEN DEL CARRUSEL AQUÍ -->
+                <img src="imagenes/caruusel/CEMPA.png" alt="Jabón líquido Cempasúchil">
+              </article>
+
+              <article class="carousel-slide">
+                <!-- CAMBIAR IMAGEN DEL CARRUSEL AQUÍ -->
+                <img src="imagenes/caruusel/DALIA.png" alt="Jabón líquido Dalia">
+              </article>
+
+              <article class="carousel-slide">
+                <!-- CAMBIAR IMAGEN DEL CARRUSEL AQUÍ -->
+                <img src="imagenes/caruusel/ORQUI.png" alt="Jabón líquido Orquídea">
+              </article>
+
+              <article class="carousel-slide">
+                <!-- CAMBIAR IMAGEN DEL CARRUSEL AQUÍ -->
+                <img src="imagenes/caruusel/BEGONIA.png" alt="Jabón líquido Begonia">
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-control carousel-control-next" type="button" aria-label="Imagen siguiente" data-carousel-next>
+            ›
+          </button>
+
+          <div class="carousel-dots" aria-label="Seleccionar imagen del carrusel">
+            <button class="active" type="button" aria-label="Ver imagen 1" data-carousel-dot></button>
+            <button type="button" aria-label="Ver imagen 2" data-carousel-dot></button>
+            <button type="button" aria-label="Ver imagen 3" data-carousel-dot></button>
+            <button type="button" aria-label="Ver imagen 4" data-carousel-dot></button>
+            <button type="button" aria-label="Ver imagen 5" data-carousel-dot></button>
+            <button type="button" aria-label="Ver imagen 6" data-carousel-dot></button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <section class="section catalog-section">
+      <div class="section-heading">
+        <span class="eyebrow">Catálogo floral</span>
+        <h2>Nuestros aromas</h2>
+        <p>Fragancias florales inspiradas en flores mexicanas.</p>
+      </div>
+
+      <div class="catalog-grid">
+        <article class="catalog-card">
+          <!-- CAMBIAR IMAGEN DE PREVISUALIZACIÓN DEL PRODUCTO AQUÍ -->
+          <img src="imagenes/mostrar/NBM.png" data-preview-src="imagenes/caruusel/NB.png" alt="Jabón líquido aroma Noche Buena">
+          <div class="catalog-content">
+            <h3>Noche Buena</h3>
+            <span class="product-category">Floral</span>
+            <!-- CAMBIAR DESCRIPCIÓN DEL PRODUCTO AQUÍ -->
+            <p>Aroma cálido y reconfortante para el cuidado diario.</p>
+            <div class="product-sizes" aria-label="Tamaños disponibles">
+              <!-- CAMBIAR IMAGEN POR TAMAÑO AQUÍ: edita data-image-src y data-image-alt en cada botón. -->
+              <span role="button" tabindex="0" data-size-label="250 ml" data-price="$89 MXN" data-image-src="imagenes/Noche Buena/250.png" data-image-alt="Noche Buena 250 ml">250 ml</span>
+              <span role="button" tabindex="0" data-size-label="500 ml" data-price="$149 MXN" data-image-src="imagenes/Noche Buena/500.png" data-image-alt="Noche Buena 500 ml">500 ml</span>
+              <span role="button" tabindex="0" data-size-label="1 litro" data-price="$249 MXN" data-image-src="imagenes/Noche Buena/1l.png" data-image-alt="Noche Buena 1 L">1 litro</span>
+            </div>
+            <p class="product-price" aria-live="polite"></p>
+            <div class="product-actions">
+              <button class="card-link product-detail-toggle" type="button" aria-expanded="false">Ver detalles</button>
+            </div>
+            <div class="product-detail-box" hidden>
+              <h4>Flor de Nochebuena</h4>
+              <strong>Beneficios y propiedades</strong>
+              <ul>
+                <li>Aroma cálido y festivo.</li>
+                <li>Diseño ideal para temporadas especiales.</li>
+                <li>Sensación acogedora y elegante.</li>
+                <li>Aporta personalidad y estilo decorativo.</li>
+                <li>Inspirado en la tradición navideña mexicana.</li>
+              </ul>
+              <strong>Perfecto para:</strong>
+              <ul>
+                <li>Temporada decembrina.</li>
+                <li>Regalos y ediciones especiales.</li>
+                <li>Decoración de baños y espacios festivos.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <!-- CAMBIAR IMAGEN DE PREVISUALIZACIÓN DEL PRODUCTO AQUÍ -->
+          <img src="imagenes/mostrar/Magnolia.png" data-preview-src="imagenes/caruusel/MON.png" alt="Jabón líquido aroma Magnolia">
+          <div class="catalog-content">
+            <h3>Magnolia</h3>
+            <span class="product-category">Floral</span>
+            <!-- CAMBIAR DESCRIPCIÓN DEL PRODUCTO AQUÍ -->
+            <p>Aroma suave y elegante inspirado en flores delicadas.</p>
+            <div class="product-sizes" aria-label="Tamaños disponibles">
+              <!-- CAMBIAR IMAGEN POR TAMAÑO AQUÍ: edita data-image-src y data-image-alt en cada botón. -->
+              <span role="button" tabindex="0" data-size-label="250 ml" data-price="$89 MXN" data-image-src="imagenes/Magnolia/250.png" data-image-alt="Magnolia 250 ml">250 ml</span>
+              <span role="button" tabindex="0" data-size-label="500 ml" data-price="$149 MXN" data-image-src="imagenes/Magnolia/500.png" data-image-alt="Magnolia 500 ml">500 ml</span>
+              <span role="button" tabindex="0" data-size-label="1 litro" data-price="$249 MXN" data-image-src="imagenes/Magnolia/1l.png" data-image-alt="Magnolia 1 L">1 litro</span>
+            </div>
+            <p class="product-price" aria-live="polite"></p>
+            <div class="product-actions">
+              <button class="card-link product-detail-toggle" type="button" aria-expanded="false">Ver detalles</button>
+            </div>
+            <div class="product-detail-box" hidden>
+              <h4>Magnolia Blanca</h4>
+              <strong>Beneficios y propiedades</strong>
+              <ul>
+                <li>Aroma limpio, elegante y relajante.</li>
+                <li>Sensación de pureza y frescura.</li>
+                <li>Ideal para piel sensible gracias a su perfil suave.</li>
+                <li>Ayuda a brindar una experiencia calmante.</li>
+                <li>Fragancia fina y sofisticada.</li>
+              </ul>
+              <strong>Perfecto para:</strong>
+              <ul>
+                <li>Hoteles, spas y baños elegantes.</li>
+                <li>Uso diario.</li>
+                <li>Personas que prefieren aromas suaves y refinados.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <!-- CAMBIAR IMAGEN DE PREVISUALIZACIÓN DEL PRODUCTO AQUÍ -->
+          <img src="imagenes/mostrar/Cempasúchil.png" data-preview-src="imagenes/caruusel/CEMPA.png" alt="Jabón líquido aroma Cempasúchil">
+          <div class="catalog-content">
+            <h3>Cempasúchil</h3>
+            <span class="product-category">Floral</span>
+            <!-- CAMBIAR DESCRIPCIÓN DEL PRODUCTO AQUÍ -->
+            <p>Aroma tradicional y envolvente con identidad mexicana.</p>
+            <div class="product-sizes" aria-label="Tamaños disponibles">
+              <!-- CAMBIAR IMAGEN POR TAMAÑO AQUÍ: edita data-image-src y data-image-alt en cada botón. -->
+              <span role="button" tabindex="0" data-size-label="250 ml" data-price="$89 MXN" data-image-src="imagenes/Cempasúchil/250.png" data-image-alt="Cempasúchil 250 ml">250 ml</span>
+              <span role="button" tabindex="0" data-size-label="500 ml" data-price="$149 MXN" data-image-src="imagenes/Cempasúchil/500.png" data-image-alt="Cempasúchil 500 ml">500 ml</span>
+              <span role="button" tabindex="0" data-size-label="1 litro" data-price="$249 MXN" data-image-src="imagenes/Cempasúchil/1l.png" data-image-alt="Cempasúchil 1 L">1 litro</span>
+            </div>
+            <p class="product-price" aria-live="polite"></p>
+            <div class="product-actions">
+              <button class="card-link product-detail-toggle" type="button" aria-expanded="false">Ver detalles</button>
+            </div>
+            <div class="product-detail-box" hidden>
+              <h4>Cempasúchil</h4>
+              <strong>Beneficios y propiedades</strong>
+              <ul>
+                <li>Aroma cálido y herbal-floral.</li>
+                <li>Inspirado en la tradición mexicana.</li>
+                <li>Sensación revitalizante y energética.</li>
+                <li>Ideal para crear una experiencia artesanal y natural.</li>
+                <li>Transmite calidez, cultura y autenticidad.</li>
+              </ul>
+              <strong>Perfecto para:</strong>
+              <ul>
+                <li>Productos artesanales.</li>
+                <li>Ambientes mexicanos y tradicionales.</li>
+                <li>Personas que buscan aromas originales.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <!-- CAMBIAR IMAGEN DE PREVISUALIZACIÓN DEL PRODUCTO AQUÍ -->
+          <img src="imagenes/mostrar/Dalia.png" data-preview-src="imagenes/caruusel/DALIA.png" alt="Jabón líquido aroma Dalia">
+          <div class="catalog-content">
+            <h3>Dalia</h3>
+            <span class="product-category">Floral</span>
+            <!-- CAMBIAR DESCRIPCIÓN DEL PRODUCTO AQUÍ -->
+            <p>Aroma delicado y femenino para una sensación fresca.</p>
+            <div class="product-sizes" aria-label="Tamaños disponibles">
+              <!-- CAMBIAR IMAGEN POR TAMAÑO AQUÍ: edita data-image-src y data-image-alt en cada botón. -->
+              <span role="button" tabindex="0" data-size-label="250 ml" data-price="$89 MXN" data-image-src="imagenes/Dalia/250.png" data-image-alt="Dalia 250 ml">250 ml</span>
+              <span role="button" tabindex="0" data-size-label="500 ml" data-price="$149 MXN" data-image-src="imagenes/Dalia/500.png" data-image-alt="Dalia 500 ml">500 ml</span>
+              <span role="button" tabindex="0" data-size-label="1 litro" data-price="$249 MXN" data-image-src="imagenes/Dalia/1l.png" data-image-alt="Dalia 1 L">1 litro</span>
+            </div>
+            <p class="product-price" aria-live="polite"></p>
+            <div class="product-actions">
+              <button class="card-link product-detail-toggle" type="button" aria-expanded="false">Ver detalles</button>
+            </div>
+            <div class="product-detail-box" hidden>
+              <h4>Dalia Rosa</h4>
+              <strong>Beneficios y propiedades</strong>
+              <ul>
+                <li>Aroma floral dulce y envolvente.</li>
+                <li>Sensación de limpieza profunda y frescura.</li>
+                <li>Ayuda a suavizar la piel después del lavado.</li>
+                <li>Fragancia alegre y delicada.</li>
+                <li>Inspirado en flores ornamentales de gran belleza.</li>
+              </ul>
+              <strong>Perfecto para:</strong>
+              <ul>
+                <li>Uso familiar.</li>
+                <li>Espacios cálidos y acogedores.</li>
+                <li>Personas que disfrutan aromas florales clásicos.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <!-- CAMBIAR IMAGEN DE PREVISUALIZACIÓN DEL PRODUCTO AQUÍ -->
+          <img src="imagenes/mostrar/Orquídea.png" data-preview-src="imagenes/caruusel/ORQUI.png" alt="Jabón líquido aroma Orquídea">
+          <div class="catalog-content">
+            <h3>Orquídea</h3>
+            <span class="product-category">Floral</span>
+            <!-- CAMBIAR DESCRIPCIÓN DEL PRODUCTO AQUÍ -->
+            <p>Aroma exótico y sofisticado para un cuidado especial.</p>
+            <div class="product-sizes" aria-label="Tamaños disponibles">
+              <!-- CAMBIAR IMAGEN POR TAMAÑO AQUÍ: edita data-image-src y data-image-alt en cada botón. -->
+              <span role="button" tabindex="0" data-size-label="250 ml" data-price="$89 MXN" data-image-src="imagenes/Orquídea/250.png" data-image-alt="Orquídea 250 ml">250 ml</span>
+              <span role="button" tabindex="0" data-size-label="500 ml" data-price="$149 MXN" data-image-src="imagenes/Orquídea/500.png" data-image-alt="Orquídea 500 ml">500 ml</span>
+              <span role="button" tabindex="0" data-size-label="1 litro" data-price="$249 MXN" data-image-src="imagenes/Orquídea/1l.png" data-image-alt="Orquídea 1 L">1 litro</span>
+            </div>
+            <p class="product-price" aria-live="polite"></p>
+            <div class="product-actions">
+              <button class="card-link product-detail-toggle" type="button" aria-expanded="false">Ver detalles</button>
+            </div>
+            <div class="product-detail-box" hidden>
+              <h4>Orquídea Rosa</h4>
+              <strong>Beneficios y propiedades</strong>
+              <ul>
+                <li>Fragancia sofisticada y duradera.</li>
+                <li>Sensación premium tipo spa.</li>
+                <li>Ayuda a crear un ambiente relajante y armonioso.</li>
+                <li>Aroma floral exótico que transmite lujo y frescura.</li>
+                <li>Ideal para consentir la piel durante el lavado.</li>
+              </ul>
+              <strong>Perfecto para:</strong>
+              <ul>
+                <li>Regalos.</li>
+                <li>Baños de estilo minimalista o elegante.</li>
+                <li>Experiencias relajantes y aromáticas.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="catalog-card">
+          <!-- CAMBIAR IMAGEN DE PREVISUALIZACIÓN DEL PRODUCTO AQUÍ -->
+          <img src="imagenes/mostrar/Begonia.png" data-preview-src="imagenes/caruusel/BEGONIA.png" alt="Jabón líquido aroma Begonia">
+          <div class="catalog-content">
+            <h3>Begonia</h3>
+            <span class="product-category">Floral</span>
+            <!-- CAMBIAR DESCRIPCIÓN DEL PRODUCTO AQUÍ -->
+            <p>Aroma fresco y natural para acompañar tu rutina.</p>
+            <div class="product-sizes" aria-label="Tamaños disponibles">
+              <!-- CAMBIAR IMAGEN POR TAMAÑO AQUÍ: edita data-image-src y data-image-alt en cada botón. -->
+              <span role="button" tabindex="0" data-size-label="250 ml" data-price="$89 MXN" data-image-src="imagenes/Begonia/250.png" data-image-alt="Begonia 250 ml">250 ml</span>
+              <span role="button" tabindex="0" data-size-label="500 ml" data-price="$149 MXN" data-image-src="imagenes/Begonia/500.png" data-image-alt="Begonia 500 ml">500 ml</span>
+              <span role="button" tabindex="0" data-size-label="1 litro" data-price="$249 MXN" data-image-src="imagenes/Begonia/1l.png" data-image-alt="Begonia 1 L">1 litro</span>
+            </div>
+            <p class="product-price" aria-live="polite"></p>
+            <div class="product-actions">
+              <button class="card-link product-detail-toggle" type="button" aria-expanded="false">Ver detalles</button>
+            </div>
+            <div class="product-detail-box" hidden>
+              <h4>Begonia Rosa</h4>
+              <strong>Beneficios y propiedades</strong>
+              <ul>
+                <li>Aroma floral suave y elegante.</li>
+                <li>Sensación relajante y fresca para manos y cuerpo.</li>
+                <li>Ayuda a mantener la piel suave e hidratada.</li>
+                <li>Ideal para uso diario gracias a su fragancia ligera.</li>
+                <li>Aporta una experiencia delicada y femenina.</li>
+              </ul>
+              <strong>Perfecto para:</strong>
+              <ul>
+                <li>Baños modernos y elegantes.</li>
+                <li>Uso frecuente en hogar u oficina.</li>
+                <li>Personas que prefieren aromas suaves y limpios.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacto">
+    <div class="footer-main">
+      <h2>Contacto</h2>
+      <ul class="footer-contact">
+        <li>XOCHIMANI • AMOLLI</li>
+        <li>C386+WVM Chimalhuacán, Estado de México</li>
+        <li>5574220167</li>
+        <br>
+        <li>xochimaniamolli@gmail.com</li>
+        <br>
+        <p><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1CqMeRvuDN/" target="_blank" rel="noopener noreferrer">Xochimani Amolli</a></p>
+        <br>
+        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/xochimani_amolli?igsh=MWo4MWItMmE4OWttaA==" target="_blank" rel="noopener noreferrer">@xochimani_amolli</a></p>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <p class="letter">Gracias por formar parte de nuestra esencia natural. </p>
+      <p class="letter">En Xochimani Amolli trabajamos para llevar bienestar, tradición y calidad a cada hogar.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
